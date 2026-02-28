@@ -1,0 +1,144 @@
+[
+    {
+      "user_input": "What is the purpose of unit testing according to CQAI's testing strategies?",
+      "reference": "Unit testing verifies small units of code (functions, classes) behave correctly in isolation. Tests should be deterministic and fast, mock external dependencies, and each unit test should assert one behavior.",
+      "reference_contexts": [
+        "Goal: Verify small units of code (functions, classes) behave correctly in isolation.",
+        "Principles: - Keep tests deterministic and fast.",
+        "Mock external dependencies (DB, network, file system) using fixtures and stubs.",
+        "Each unit test should assert one behavior."
+      ]
+    },
+    {
+      "user_input": "What are the fairness metrics mentioned in the bias and fairness testing section?",
+      "reference": "Fairness metrics include demographic parity (compare positive rates across groups), equalized odds (compare TPR/FPR across groups), calibration within groups (check score calibration for subgroups), and counterfactual fairness checks where applicable.",
+      "reference_contexts": [
+        "Fairness metrics: Demographic parity: compare positive rates across groups.",
+        "Equalized odds: compare TPR/FPR across groups.",
+        "Calibration within groups: check score calibration for subgroups.",
+        "Counterfactual fairness checks where applicable."
+      ]
+    },
+    {
+      "user_input": "What is the role of the Chief Information Security Officer at CQAI?",
+      "reference": "The CISO owns cybersecurity strategy, risk management, and compliance oversight.",
+      "reference_contexts": [
+        "Chief Information Security Officer (CISO): Owns cybersecurity strategy, risk management, and compliance oversight."
+      ]
+    },
+    {
+      "user_input": "What are the data classification tiers used at CQAI?",
+      "reference": "Data is classified into four tiers: Tier 1 – Public (marketing assets, public documentation), Tier 2 – Internal (SOPs, team handbooks), Tier 3 – Confidential (customer records, employee information, financial data), Tier 4 – Restricted (highly sensitive PII, biometric data, cryptographic secrets, AI training datasets containing identifiers).",
+      "reference_contexts": [
+        "Data is classified into four tiers:",
+        "Tier 1 – Public: Marketing assets, public documentation.",
+        "Tier 2 – Internal: Internal SOPs, team handbooks.",
+        "Tier 3 – Confidential: Customer records, employee information, financial data.",
+        "Tier 4 – Restricted: Highly sensitive PII, biometric data, cryptographic secrets, AI training datasets containing identifiers."
+      ]
+    },
+    {
+      "user_input": "What encryption standards does CQAI require for data at rest?",
+      "reference": "CQAI requires AES-256 encryption for all data storage at rest including databases, blob storage, caches, and backups.",
+      "reference_contexts": [
+        "At Rest: AES‑256 for all data storage (databases, blob storage, caches, backups)."
+      ]
+    },
+    {
+      "user_input": "What is CQAI's mission statement?",
+      "reference": "To democratize Artificial Intelligence and Quantum Computing by providing world-class training, developing innovative solutions, and conducting impactful research that empowers individuals and organizations in Kashmir and beyond to thrive in the AI-driven future.",
+      "reference_contexts": [
+        "Our Mission: To democratize Artificial Intelligence and Quantum Computing by providing world-class training, developing innovative solutions, and conducting impactful research that empowers individuals and organizations in Kashmir and beyond to thrive in the AI-driven future."
+      ]
+    },
+    {
+      "user_input": "When was Chinar Quantum AI formally incorporated?",
+      "reference": "Chinar Quantum AI Private Limited was formally incorporated on 26 June 2024, per records from the Ministry of Corporate Affairs in India, although CQAI began operations in early 2022.",
+      "reference_contexts": [
+        "Although CQAI began operations in early 2022, the legal entity named Chinar Quantum AI Private Limited was formally incorporated on 26 June 2024.",
+        "This is per records from the Ministry of Corporate Affairs in India."
+      ]
+    },
+    {
+      "user_input": "What is the duration of the Machine Learning Fundamentals course at CQAI?",
+      "reference": "Machine Learning Fundamentals course is 8 weeks (120 hours) in duration at intermediate level with prerequisites of Python Programming and Basic Mathematics.",
+      "reference_contexts": [
+        "Course: Machine Learning Fundamentals.",
+        "Duration: 8 weeks (120 hours).",
+        "Level: Intermediate.",
+        "Prerequisites: Python Programming, Basic Mathematics."
+      ]
+    },
+    {
+      "user_input": "What are the learning objectives for the Python Programming for AI/ML course?",
+      "reference": "Learning objectives include: write clean, efficient Python code; use Python data structures; handle files and data I/O; utilize NumPy; work with Pandas; create visualizations using Matplotlib and Seaborn; use Jupyter notebooks; understand OOP concepts; work with Python virtual environments; and use Git for version control.",
+      "reference_contexts": [
+        "Learning Objectives: Write clean, efficient Python code following industry standards.",
+        "Use Python data structures (lists, dictionaries, tuples, sets).",
+        "Handle files and data I/O operations.",
+        "Utilize NumPy for numerical computing.",
+        "Work with Pandas for data manipulation.",
+        "Create visualizations using Matplotlib and Seaborn.",
+        "Use Jupyter notebooks for interactive development.",
+        "Understand object-oriented programming concepts.",
+        "Work with Python virtual environments.",
+        "Use Git for version control."
+      ]
+    },
+    {
+      "user_input": "What is the probationary period for new employees at CQAI?",
+      "reference": "All new employees undergo a probationary period of 90 days (3 months) from date of joining, with performance reviews at 30-day check-in, 60-day review, and 90-day evaluation.",
+      "reference_contexts": [
+        "All new employees (except senior leadership hired directly) undergo a probationary period:",
+        "Duration: 90 days (3 months) from date of joining.",
+        "Performance Reviews: 30-day check-in, 60-day review, 90-day evaluation."
+      ]
+    },
+    {
+      "user_input": "What are the statutory leave entitlements at CQAI?",
+      "reference": "Earned Leave: 1.5 days per month (18 days per year), can be accumulated up to 30 days. Casual Leave: 12 days per year, cannot be carried forward. Sick Leave: 12 days per year, cannot be carried forward or encashed.",
+      "reference_contexts": [
+        "Earned Leave (EL): Accrual: 1.5 days per month (18 days per year).",
+        "Can be accumulated up to 30 days.",
+        "Casual Leave (CL): Entitlement: 12 days per year.",
+        "Cannot be carried forward.",
+        "Sick Leave (SL): Entitlement: 12 days per year.",
+        "Cannot be carried forward or encashed."
+      ]
+    },
+    {
+      "user_input": "What is the contact email for CQAI?",
+      "reference": "The contact email is contact@chinarqai.com.",
+      "reference_contexts": [
+        "Email Address: contact@chinarqai.com"
+      ]
+    },
+    
+   
+    
+    {
+      "user_input": "What SOP must be followed for AI model deployment at CQAI?",
+      "reference": "The AI Model Deployment Workflow requires: Code Review (peer-reviewed before merging), QA Testing (deploy to staging), Containerization (Docker), Approval (Tech Lead/CTO), and Monitoring (7 days post-deployment).",
+      "reference_contexts": [
+        "SOP 1: AI Model Deployment Workflow.",
+        "1. Code Review: Every commit must be peer-reviewed before merging.",
+        "2. QA Testing: Deploy to staging environment for functionality tests.",
+        "3. Containerization: Package models using Docker.",
+        "4. Approval: Deployment approved by Tech Lead/CTO.",
+        "5. Monitoring: Post-deployment monitoring for 7 days."
+      ]
+    },
+    {
+      "user_input": "What are the data handling requirements according to CQAI's SOPs?",
+      "reference": "Data handling requirements include: all datasets must be anonymized, separate raw and processed data storage, role-based access control for sensitive data, and weekly data backup required.",
+      "reference_contexts": [
+        "SOP 2: Data Handling.",
+        "All datasets must be anonymized.",
+        "Separate raw and processed data storage.",
+        "Role-based access control for sensitive data.",
+        "Weekly data backup required."
+      ]
+    }
+    
+    
+  ]

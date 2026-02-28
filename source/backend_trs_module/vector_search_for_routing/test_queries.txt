@@ -1,0 +1,89 @@
+HR
+
+“I noticed my health insurance claim hasn’t been processed yet. Who should I follow up with?”
+
+“Can someone clarify how the new performance bonus criteria are applied?”
+
+“I need to update my emergency contact information but can’t find the form.”
+
+“Is there a way to request unpaid leave retroactively for last month?”
+
+“I received a notification about training but I’m already enrolled—should I ignore it?”
+
+“I recently received a notification that my performance review has been scheduled, but I haven’t received any information about the format or criteria, and I’m concerned about preparing adequately. Could someone clarify the expectations and whether any documents need to be submitted beforehand?”
+
+“I tried to update my emergency contact and bank account details in the HR portal, but the system keeps giving an error message. I need to make these updates before the next payroll cycle, and I’m not sure if the issue is on my side or with the system.”
+
+“I requested unpaid leave for last month due to personal reasons, but HR mentioned it was not approved. I had submitted all forms on time. Can someone help me understand why the request was rejected and what steps I need to take to get it approved retroactively?”
+
+“I noticed that my health insurance claim for a recent medical procedure hasn’t been processed, even though I submitted all the required documents two weeks ago. Who should I contact to follow up and ensure the claim is completed promptly?”
+
+“The training portal shows that I’m already enrolled in a mandatory course, but I haven’t received any confirmation emails or login credentials. I’m worried this might affect my compliance record. Can HR confirm my enrollment and provide guidance?”
+
+IT
+
+My laptop crashes every time I open multiple browser tabs with our internal apps.”
+
+“I can’t access the shared drive even though I have been granted permissions last week.”
+
+“The email client keeps marking internal messages as spam; what should I do?”
+
+“After the latest update, the VPN disconnects randomly during meetings.”
+
+“How do I recover a document I deleted from the cloud storage accidentally?”
+
+“The projector in the conference room isn’t recognized by my laptop.”
+
+“I get a ‘Certificate Error’ when trying to open the company portal on Chrome.”
+
+“The video call app lags severely only on the second monitor.”
+
+“I’m unable to sync my mobile device with the company calendar.”
+
+“The printer prints gibberish when I try to print PDF reports.”
+
+“I’ve been trying to connect to the company VPN for the past two days, and while it initially connects, it frequently drops after 10–15 minutes, especially when I’m on video calls, and I’ve already tried restarting my laptop and router but the issue persists. Can someone help me troubleshoot this?”
+
+“Whenever I try to open multiple Excel files stored on the shared drive simultaneously, my system freezes, and I lose unsaved work, which is causing delays in preparing reports for management. Is there a recommended workflow or setting to prevent this from happening?”
+
+“After the recent Windows update, several of my internal applications are showing ‘Access Denied’ errors even though my permissions haven’t changed, and IT support suggested checking credentials, but I’m still unable to log in. Can this be escalated or fixed?”
+
+“I’m trying to print large PDF reports to the office printer, but the print job fails halfway through, and sometimes the printer outputs garbled text. I’ve confirmed the printer drivers are up to date, but this keeps happening. How can I ensure successful printing of large documents?”
+
+“My email client has started marking internal newsletters and notifications as spam, and it’s causing me to miss important messages. I’ve checked filters and rules, but nothing seems to fix it. Is there a way to whitelist these messages or correct the issue?”
+
+
+Media and Communication
+
+
+The social media scheduler is showing wrong posting times for our campaigns.”
+
+“How can I adjust the email template without breaking the dynamic content?”
+
+“Our ad metrics dashboard shows inconsistent numbers compared to Google Analytics.”
+
+“I need access to the updated brand assets but the shared folder seems outdated.”
+
+“Which campaign should we prioritize for maximum reach during the holiday season?”
+
+“The influencer content hasn’t synced to the automated posting tool.”
+
+“I need to generate a report showing engagement by audience segment, but the tool isn’t giving correct data.”
+
+“Can we test two versions of the landing page without affecting the main site?”
+
+“The marketing automation workflow skipped some contacts in the last batch.”
+
+“I’m seeing duplicate entries in the CRM for leads generated from social campaigns.”
+
+Facilities 
+
+The air conditioning in the west wing only seems to work intermittently and starts making a loud buzzing noise after 5 PM. This is causing discomfort for employees working late shifts. Can facilities check if this is a maintenance issue or a scheduling problem?”
+
+“I need to move several heavy pieces of equipment between floors for a project, but I’m unsure about the correct procedure, including any approvals needed, safety guidelines, or access to the freight elevator. Can facilities provide step-by-step instructions?”
+
+“The elevator on the 3rd floor occasionally stops responding to button presses, and several employees have reported being stuck temporarily. What is the process for reporting and repairing this issue, and is there a temporary solution until it’s fixed?”
+
+“There’s a minor water leak near the coffee area that seems to only appear when someone uses the sink, and it hasn’t caused flooding yet, but I’m concerned it might worsen. Can someone from facilities inspect and fix it before it becomes a bigger problem?”
+
+“I need temporary access to the loading dock outside regular hours for a project delivery, but the request form isn’t clear on who approves it and what safety protocols must be followed. Can facilities guide me on how to get access efficiently?”

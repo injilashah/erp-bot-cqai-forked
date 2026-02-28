@@ -1,0 +1,54 @@
+id,query,department
+0,I noticed my health insurance claim hasn’t been processed yet. Who should I follow up with?,HR
+1,Can someone clarify how the new performance bonus criteria are applied?,HR
+2,I need to update my emergency contact information but can’t find the form.,HR
+3,Is there a way to request unpaid leave retroactively for last month?,HR
+4,The training portal shows I’m enrolled but I haven’t received login details.,HR
+5,My laptop crashes every time I open multiple browser tabs with internal apps.,IT
+6,I can’t access the shared drive even though permissions were granted last week.,IT
+7,The VPN disconnects randomly during meetings after the latest update.,IT
+8,The email client keeps marking internal messages as spam.,IT
+9,I’m getting a certificate error when opening the company portal on Chrome.,IT
+10,The social media scheduler is showing incorrect posting times.,Media and Communication
+11,Our ad metrics dashboard differs from Google Analytics.,Media and Communication
+12,I need access to updated brand assets but the folder is outdated.,Media and Communication
+13,Influencer content hasn’t synced to the posting tool.,Media and Communication
+14,Duplicate lead entries appearing in CRM from campaigns.,Media and Communication
+15,AC in the west wing works intermittently and makes loud noise.,Facilities
+16,The elevator on the 3rd floor stops responding occasionally.,Facilities
+17,There’s a minor water leak near the coffee area.,Facilities
+18,Need guidance to move heavy equipment between floors.,Facilities
+19,Requesting temporary after-hours loading dock access.,Facilities
+20,API response times increased after backend deployment.,COI
+21,CI pipeline fails in production despite local success.,COI
+22,ML model accuracy dropped after retraining.,COI
+23,Intermittent authentication failures between microservices.,COI
+24,Vector search results irrelevant after index update.,COI
+25,Students cannot access recorded sessions.,Trainings
+26,Attendance not marked correctly for live session.,Trainings
+27,Final project submissions show incomplete.,Trainings
+28,Certificates not generated after course completion.,Trainings
+29,Students struggling with local environment setup.,Trainings
+30,“I recently received a notification that my performance review has been scheduled but I haven’t received any information about the format or criteria and I’m concerned about preparing adequately. Could someone clarify the expectations and whether any documents need to be submitted beforehand?”,HR
+31,“I tried to update my emergency contact and bank account details in the HR portal but the system keeps giving an error message. I need to make these updates before the next payroll cycleand I’m not sure if the issue is on my side or with the system.,HR
+32,I requested unpaid leave for last month due to personal reasons but HR mentioned it was not approved. I had submitted all forms on time. Can someone help me understand why the request was rejected and what steps I need to take to get it approved retroactively?,HR
+33,I noticed that my health insurance claim for a recent medical procedure hasn’t been processed even though I submitted all the required documents two weeks ago. Who should I contact to follow up and ensure the claim is completed promptly?,HR
+34,“The training portal shows that I’m already enrolled in a mandatory course but I haven’t received any confirmation emails or login credentials. I’m worried this might affect my compliance record. Can HR confirm my enrollment and provide guidance?,HR
+35,"I recently received a notification that my performance review has been scheduled, but I haven’t received any information about the format or criteria, and I’m concerned about preparing adequately. Could someone clarify the expectations and whether any documents need to be submitted beforehand?",HR
+36,"I tried to update my emergency contact and bank account details in the HR portal, but the system keeps giving an error message. I need to make these updates before the next payroll cycle, and I’m not sure if the issue is on my side or with the system.",HR
+37,"I requested unpaid leave for last month due to personal reasons, but HR mentioned it was not approved even though I submitted all forms on time. Can someone help me understand why it was rejected and how to get it approved retroactively?",HR
+38,"I’ve been trying to connect to the company VPN for the past two days. While it connects initially, it drops after 10–15 minutes during video calls. I’ve restarted my laptop and router, but the issue persists. Can someone help troubleshoot this?",IT
+39,"Whenever I try to open multiple Excel files from the shared drive at the same time, my system freezes and I lose unsaved work, delaying reports for management. Is there a recommended workaround or setting?",IT
+40,"After the recent Windows update, several internal applications show ‘Access Denied’ errors even though my permissions haven’t changed. IT support suggested checking credentials, but I still can’t log in.",IT
+41,"Our ad metrics dashboard is showing inconsistent numbers compared to Google Analytics, and this is causing confusion in campaign performance reviews. Can someone help identify why the data doesn’t match?",Media and Communication
+42,"I need to generate a report showing engagement by audience segment, but the marketing tool isn’t returning correct data. This report is needed for leadership review.",Media and Communication
+43,"The marketing automation workflow skipped some contacts in the last campaign batch, and we’re unsure why they were excluded.",Media and Communication
+44,"The air conditioning in the west wing works intermittently and starts making a loud buzzing noise after 5 PM, causing discomfort for employees working late shifts. Can facilities check if this is a maintenance or scheduling issue?",Facilities
+45,"The elevator on the 3rd floor occasionally stops responding to button presses, and several employees reported being temporarily stuck. What is the process to report and fix this, and is there a temporary solution?",Facilities
+46,"There’s a minor water leak near the coffee area that appears only when the sink is used. It hasn’t flooded yet, but I’m concerned it could worsen. Can facilities inspect it?",Facilities
+47,"After the recent backend deployment, our API response times have increased significantly under load. Since no database queries were changed, we suspect an infrastructure or caching issue. Can someone help investigate?",COI
+48,"The frontend build works locally, but the CI pipeline fails in production with dependency and hydration errors, blocking today’s release. We need urgent guidance.",COI
+49,Our ML model’s accuracy dropped after retraining even though the dataset was expanded. Could this be related to data quality or feature engineering issues?,COI
+50,"Several students from the current batch are unable to access recorded sessions from last week, even though they are marked as enrolled. This is affecting their ability to keep up with the course.",Trainings
+51,"Attendance for yesterday’s live training session was not marked correctly for many students, and they are worried this may affect certification eligibility.",Trainings
+52,"Certificates have not been generated for students who completed the course last month, despite multiple follow-ups. Can we get an update on this?",Trainings

@@ -1,0 +1,798 @@
+,id,query,department
+0,0,Cross-promotion opportunity evaluation,Media and communications
+1,1,Spam filter blocking legitimate messages,IT
+2,2,Key card deactivation for terminated employee,Facilities
+3,3,Font licensing for commercial use question,Media and communications
+4,4,Copyright clearance for music track,Media and communications
+5,5,Desk drawer stuck cannot open,Facilities
+6,6,VoIP calls have one-way audio,IT
+7,7,Ethics hotline contact information,HR
+8,8,Internet reimbursement claim process,HR
+9,9,Partnership agreement legal review needed,Media and communications
+10,10,Webcam showing black screen in meetings,IT
+11,11,Password expired but reset link broken,IT
+12,12,Privacy screen installation needed,Facilities
+13,13,Noise complaint from adjacent office,Facilities
+14,14,"Content marketing strategy underperforming — posting frequency dropped, organic traffic down 28%. Need revised editorial calendar, SEO research, outsourcing plan, and performance dashboard.",Branding and Marketing
+15,15,Room temperature adjustment request,Facilities
+16,16,Mental health support resource access,HR
+17,17,Cannot recall sent email,IT
+18,18,SEO tool crawl budget exceeded,Media and communications
+19,19,Background verification pending for two months,HR
+20,20,Final settlement pending after resignation,HR
+21,21,Background processes consuming excessive CPU,IT
+22,22,IDE crashing when debugging,IT
+23,23,Footrest missing from workstation,Facilities
+24,24,Outlook search returning no results,IT
+25,25,DHCP not assigning IP address,IT
+26,26,Parking pass renewal application,HR
+27,27,Distribution list not delivering to all members,IT
+28,28,License key activation failed,IT
+29,29,Audio mastering quality improvement needed,Media and communications
+30,30,Leave calendar not syncing with Outlook,HR
+31,31,Registry corruption detected,IT
+32,32,Designation change in all systems required,HR
+33,33,Desk lamp flickering intermittently,Facilities
+34,34,WordPress plugin conflict breaking site,Media and communications
+35,35,Locker door lock broken,Facilities
+36,36,Compensatory off not credited after weekend work,HR
+37,37,SAML assertion error on external service,IT
+38,38,Asset library organization needed,Media and communications
+39,39,I forgot my email id to my EMS,IT
+40,40,Facebook Business Manager access revoked,Media and communications
+41,41,Email client keeps asking for password,IT
+42,42,Harassment complaint formal filing,HR
+43,43,Discrimination concern reporting,HR
+44,44,VPN client certificate expired,IT
+45,45,API key expired for third-party service,Media and communications
+46,46,i cannot login to my EMS,IT
+47,47,Carousel post only showing first image,Media and communications
+48,48,Hootsuite scheduling not syncing with Twitter,Media and communications
+49,49,Stairwell lighting completely out,Facilities
+50,50,CDN cache not purging after update,Media and communications
+51,51,Video upload failing at 95 percent,Media and communications
+52,52,Our logo was used incorrectly in the partner’s social media post. Can you coordinate a correction immediately?,Branding and Marketing
+53,53,Severance package calculation question,HR
+54,54,Remote desktop connection refused,IT
+55,55,Port forwarding not working on router,IT
+56,56,Real-time analytics delayed by hours,Media and communications
+57,57,IPv6 connectivity not working,IT
+58,58,Network drive mapping fails with access denied,IT
+59,59,Network share access intermittent,IT
+60,60,Unpaid leave affecting salary deduction,HR
+61,61,"Product packaging redesign required — outdated design, sustainability concerns. Need design concepts, material research, manufacturing coordination, regulatory compliance, and rollout planning.",Branding and Marketing
+62,62,Reimbursement claim approved but not paid,HR
+63,63,Citrix workspace credentials rejected,IT
+64,64,Email deliverability score dropped,Media and communications
+65,65,Transfer letter to new location not issued,HR
+66,66,Sound card not detected after reboot,IT
+67,67,YouTube thumbnail not updating after change,Media and communications
+68,68,Drinking water quality concern,Facilities
+69,69,Panic button location information,Facilities
+70,70,Overtime payment calculation verification needed,HR
+71,71,Tax deduction (TDS) calculation seems wrong,HR
+72,72,Landing page changes not going live,Media and communications
+73,73,Ergonomic assessment for new furniture,Facilities
+74,74,DLL file missing error on startup,IT
+75,75,Account locked after failed login attempts,IT
+76,76,Google Analytics tracking code not working,Media and communications
+77,77,Export report file corrupted or empty,Media and communications
+78,78,Contact list not importing correctly,IT
+79,79,Color palette not matching brand standards,Media and communications
+80,80,Docking station USB ports not working,IT
+81,81,Stock photo licensing verification needed,Media and communications
+82,82,Hard drive making clicking sounds,IT
+83,83,Shift swap request denied without reason,HR
+84,84,3D model file corrupted,Media and communications
+85,85,Employee handbook latest version needed,HR
+86,86,Proxy server returning 407 authentication required,IT
+87,87,Printer consumables order,Facilities
+88,88,Twitter thread breaking after third tweet,Media and communications
+89,89,Bullying incident formal complaint,HR
+90,90,Cannot ping gateway from workstation,IT
+91,91,File transfer speeds extremely slow,IT
+92,92,Ceiling tiles water stained and sagging,Facilities
+93,93,Visitor badge printer out of paper,Facilities
+94,94,Fire extinguisher inspection overdue,Facilities
+95,95,Shopify product feed not updating,Media and communications
+96,96,Pest control service scheduling needed,Facilities
+97,97,Non-compete clause interpretation,HR
+98,98,Influencer contract negotiation pending,Media and communications
+99,99,Subtitle file not attaching to video,Media and communications
+100,100,Session expires too quickly on portal,IT
+101,101,Water dispenser leaking on floor,Facilities
+102,102,Vending machine coin slot jammed,Facilities
+103,103,Transcript generation for video content,Media and communications
+104,104,Dishwasher not completing cycle,Facilities
+105,105,Pest seen in pantry area,Facilities
+106,106,Leave quota reset timing unclear,HR
+107,107,Blue screen error code 0x0000007B,IT
+108,108,Cushion padding worn out on seating,Facilities
+109,109,We’re getting negative feedback about the recent ad campaign’s tone; can the brand strategy team assess and propose a crisis response plan?,Branding and Marketing
+110,110,Calendar invites not syncing across devices,IT
+111,111,Housing rent allowance calculation query,HR
+112,112,Probation confirmation letter not received,HR
+113,113,Bulletin board cork deteriorated,Facilities
+114,114,Transfer to different department request,HR
+115,115,Email encryption certificate expired,IT
+116,116,Promotion letter shows incorrect designation,HR
+117,117,Privacy violation incident report,HR
+118,118,Zapier automation workflow stopped,Media and communications
+119,119,Workplace conflict mediation request,HR
+120,120,Wellness program participation credit,HR
+121,121,Increment not applied as per appraisal,HR
+122,122,"Marketing attribution infrastructure inadequate — need multi-touch attribution model, tool evaluation, integrations, dashboards, and ROI methodology.",Branding and Marketing
+123,123,Security escort request for late hours,Facilities
+124,124,Advance salary request for emergency,HR
+125,125,Version control conflict in design file,Media and communications
+126,126,Two-factor authentication reset needed for account,Media and communications
+127,127,Password complexity requirements unclear,IT
+128,128,Parking spot allocation request,Facilities
+129,129,Office supplies cabinet restocking,Facilities
+130,130,Ambassador program onboarding materials,Media and communications
+131,131,Confidentiality agreement signing pending,HR
+132,132,Emergency leave request needs immediate approval,HR
+133,133,Website contact form submissions not received,Media and communications
+134,134,Attendance biometric punch not recorded,HR
+135,135,Sentiment analysis showing incorrect tone,Media and communications
+136,136,Campaign performance metrics not loading,Media and communications
+137,137,Sponsorship deliverables tracking unclear,Media and communications
+138,138,Mentor assignment not yet done,HR
+139,139,Employee engagement survey feedback,HR
+140,140,Attribution model not working correctly,Media and communications
+141,141,Generator not starting during power outage,Facilities
+142,142,Gym membership enrollment question,HR
+143,143,Suspicious package found in mailroom,Facilities
+144,144,Basement flooding after heavy rain,Facilities
+145,145,BIOS settings reset after power loss,IT
+146,146,Ping succeeds but web browsing fails,IT
+147,147,Flexible working hours policy query,HR
+148,148,Email signature not appearing on replies,IT
+149,149,DNS resolution failing for internal domains,IT
+150,150,Survey tool responses not exporting,Media and communications
+151,151,Cubicle divider panel damaged,Facilities
+152,152,Organization chart outdated information,HR
+153,153,Water pressure very low in restrooms,Facilities
+154,154,SSL handshake failure on secure sites,IT
+155,155,Team calendar not showing colleague absences,HR
+156,156,Resignation withdrawal application,HR
+157,157,Office plant maintenance neglected,Facilities
+158,158,Water leakage from ceiling in corridor,Facilities
+159,159,Payroll processing delayed beyond usual date,HR
+160,160,Employee referral bonus not paid,HR
+161,161,Performance improvement plan clarification,HR
+162,162,Disk usage at 100 percent constantly,IT
+163,163,External hard drive not mounting,IT
+164,164,Shared mailbox permissions not applying,IT
+165,165,Conference room AV setup assistance,Facilities
+166,166,LinkedIn article stuck in draft status,Media and communications
+167,167,Creche facility enrollment for child,HR
+168,168,Catering order for client meeting,Facilities
+169,169,Standing desk motor not working,Facilities
+170,170,Campaign start date missed due to approval delay,Media and communications
+171,171,Dedicated desk vs hot desk policy,Facilities
+172,172,Full and final settlement clearance delayed,HR
+173,173,Headset microphone not picking up audio,IT
+174,174,Bounce rate spike investigation needed,Media and communications
+175,175,Podcast episode upload timeout error,Media and communications
+176,176,Unsafe working conditions alert,HR
+177,177,Video processing stuck for three hours,Media and communications
+178,178,Cable management tray detached,Facilities
+179,179,Building management system showing errors,Facilities
+180,180,After hours building access request,Facilities
+181,181,Windows domain trust relationship broken,IT
+182,182,Water cooler filter replacement due,Facilities
+183,183,Hot desk allocation request,Facilities
+184,184,Work from home attendance not marked,HR
+185,185,Relieving letter format correction needed,HR
+186,186,Creative collaboration tool access,Media and communications
+187,187,Motion sensor lights staying on constantly,Facilities
+188,188,Email forwarding rule failed,IT
+189,189,Entrance turnstile malfunctioning,Facilities
+190,190,Annual leave balance showing incorrect days,HR
+191,191,Social listening alerts not triggering,Media and communications
+192,192,Biometric login not working on new device,IT
+193,193,Training budget allocation for certification,HR
+194,194,Toner cartridge replacement needed urgently,Facilities
+195,195,Notice period buyout request,HR
+196,196,Temperature in break room too cold,Facilities
+197,197,Historical data export incomplete,Media and communications
+198,198,ID badge replacement for lost card,Facilities
+199,199,Loss of pay days calculated wrongly,HR
+200,200,Network monitoring showing high error rate,IT
+201,201,Published post not visible on Instagram feed,Media and communications
+202,202,Whiteboard surface not erasing cleanly,Facilities
+203,203,User-generated content rights unclear,Media and communications
+204,204,Courier pickup scheduling,Facilities
+205,205,Building evacuation drill scheduling,Facilities
+206,206,Conversion funnel analysis broken,Media and communications
+207,207,Upstream packet loss detected,IT
+208,208,VPN connection fails with timeout error,IT
+209,209,"Trade show season approaching with 5 major events — need booth graphics, promotional items, email campaigns, lead capture integration, follow-up templates, and ROI tracking.",Branding and Marketing
+210,210,Stress management counseling needed,HR
+211,211,System restore point creation failing,IT
+212,212,Loan repayment deduction higher than agreed,HR
+213,213,Experience certificate request for visa,HR
+214,214,Traffic source breakdown missing channels,Media and communications
+215,215,API rate limit exceeded for analytics,Media and communications
+216,216,Meeting room chairs squeaking loudly,Facilities
+217,217,Live stream buffer lag excessive,Media and communications
+218,218,Buffer queue not posting to LinkedIn,Media and communications
+219,219,Fans running loudly constantly,IT
+220,220,Domain DNS propagation delay,Media and communications
+221,221,Office supplies delivery coordination,Facilities
+222,222,Cafeteria menu today inquiry,Facilities
+223,223,Exit interview scheduling conflict,HR
+224,224,Network adapter disabled itself,IT
+225,225,Print proof approval required urgently,Media and communications
+226,226,Cron job not executing scheduled tasks,IT
+227,227,Multiple punch-in entries causing errors,HR
+228,228,Loading dock ramp damaged,Facilities
+229,229,Referral tracking link not working,Media and communications
+230,230,Content reach suddenly dropped significantly,Media and communications
+231,231,Multi-platform post preview broken,Media and communications
+232,232,Campaign ad not running despite approval,Media and communications
+233,233,Mailchimp integration campaign sync issue,Media and communications
+234,234,SharePoint authentication loop,IT
+235,235,Windows update error 0x80070002,IT
+236,236,Exchange rate used for international transfer wrong,HR
+237,237,Application crashes when opening large files,IT
+238,238,Separation certificate with wrong dates,HR
+239,239,Laptop procurement for work from home,HR
+240,240,Access log audit request,Facilities
+241,241,Health insurance card not activated,HR
+242,242,OAuth token refresh failing,IT
+243,243,Emergency exit door stuck closed,Facilities
+244,244,Two-factor authentication code not received,IT
+245,245,Vehicle gate pass issuance,Facilities
+246,246,Receiving duplicate emails,IT
+247,247,Laptop battery draining rapidly,IT
+248,248,Event space booking for town hall,Facilities
+249,249,Certificate error when accessing intranet,IT
+250,250,Furniture disposal for old items,Facilities
+251,251,CD/DVD drive not reading discs,IT
+252,252,UPS battery backup time insufficient,Facilities
+253,253,Remote work permanent arrangement request,HR
+254,254,Kerberos ticket expired prematurely,IT
+255,255,Bookshelf unstable and needs securing,Facilities
+256,256,API returning 500 internal server error,IT
+257,257,Memory leak causing system slowdown,IT
+258,258,UTM parameters not captured in reports,Media and communications
+259,259,Refrigerator temperature too warm,Facilities
+260,260,Animation rendering time excessive,Media and communications
+261,261,Security camera view blocked by tree,Facilities
+262,262,Storage space allocation needed,Facilities
+263,263,Work-life balance concern discussion,HR
+264,264,Printer paper tray empty in copy room,Facilities
+265,265,Code of conduct violation reporting,HR
+266,266,LDAP authentication timing out,IT
+267,267,Logo file in vector format required,Media and communications
+268,268,Employment verification letter for loan,HR
+269,269,Trademark usage approval required,Media and communications
+270,270,Marketing materials for the product launch have outdated slogans; please escalate to the creative and communications team for revision.,Branding and Marketing
+271,271,Media library upload limit reached,Media and communications
+272,272,The client’s logo placement in our co-branded event banner violates their brand manual. Can we get design approval rechecked?,Branding and Marketing
+273,273,Ergonomic assessment request for workstation,HR
+274,274,Contractor background check verification,Facilities
+275,275,Furniture moving assistance required,Facilities
+276,276,Smart card reader not detected,IT
+277,277,Investment declaration not reflecting in salary,HR
+278,278,The influencer we collaborated with posted unapproved content that misrepresents our brand values. This needs urgent action.,Branding and Marketing
+279,279,Kitchen sink drainage clogged,Facilities
+280,280,Print spooler service stopped working,IT
+281,281,Professional tax deduction missing,HR
+282,282,Competitor analysis tool access needed,Media and communications
+283,283,Network printer showing offline,IT
+284,284,Contest rules legal compliance check,Media and communications
+285,285,"Planning a major brand refresh initiative for next fiscal year — current brand identity feels outdated. Need agency hiring, research, project timeline, budgeting, and rollout planning.",Branding and Marketing
+286,286,The new campaign visuals don’t align with our brand color guidelines. Can we get this reviewed by the branding team?,Branding and Marketing
+287,287,Coffee beans refill required,Facilities
+288,288,Wireless keyboard losing connection,IT
+289,289,Floor tiles cracked creating trip hazard,Facilities
+290,290,Comment moderation policy enforcement,Media and communications
+291,291,ROI calculation spreadsheet formula error,Media and communications
+292,292,Co-marketing campaign approval pending,Media and communications
+293,293,Video editing software crashing frequently,Media and communications
+294,294,Email newsletter showing formatting issues,Media and communications
+295,295,Security incident report filing,Facilities
+296,296,External monitor not detected via HDMI,IT
+297,297,BGP routing table not updating,IT
+298,298,Video editing software license expired,Media and communications
+299,299,Filing cabinet drawer jammed shut,Facilities
+300,300,SSO redirect loop on dashboard,IT
+301,301,Elevator stopped between floors,Facilities
+302,302,Mobile phone bill reimbursement limit,HR
+303,303,Authentication failed for company WiFi,IT
+304,304,Bereavement leave policy clarification needed,HR
+305,305,Sick leave requires medical certificate upload,HR
+306,306,Leave approval workflow not routing to manager,HR
+307,307,Cafeteria meal card balance issue,HR
+308,308,Our digital marketing budget was exceeded by 30% without approval — please have this reviewed by marketing operations.,Branding and Marketing
+309,309,Click-through rate reporting discrepancy,Media and communications
+310,310,Late coming entry dispute,HR
+311,311,Cannot authenticate to domain controller,IT
+312,312,Lunch delivery vendor contact needed,Facilities
+313,313,Hashtags not linking in post caption,Media and communications
+314,314,Access card reader offline at entry,Facilities
+315,315,Reference check consent form not filled,HR
+316,316,Solar panel system not generating power,Facilities
+317,317,HVAC system making loud noise,Facilities
+318,318,Roof leak damaging office furniture,Facilities
+319,319,Security guard post left unattended,Facilities
+320,320,Anonymous feedback submission method,HR
+321,321,Sandwich leave policy application question,HR
+322,322,Scheduled content posting at wrong time,Media and communications
+323,323,Leave encashment request pending for two months,HR
+324,324,Docker container networking issues,IT
+325,325,Draft auto-save not functioning,Media and communications
+326,326,Keyword ranking tracker not updating,Media and communications
+327,327,Unable to join WiFi with correct password,IT
+328,328,Early departure not logged properly,HR
+329,329,I forgot my password to my EMS,IT
+330,330,Contract renewal pending before expiry date,HR
+331,331,Design review feedback not actionable,Media and communications
+332,332,Table surface scratched needs refinishing,Facilities
+333,333,Webmail interface loading slowly,IT
+334,334,Inappropriate communication complaint,HR
+335,335,Automatic door sensor delayed response,Facilities
+336,336,Commission payout formula clarification,HR
+337,337,Slow boot time after recent update,IT
+338,338,Story highlights disappeared from profile,Media and communications
+339,339,Switch port showing error disabled,IT
+340,340,Emails stuck in outbox not sending,IT
+341,341,Smoke detector beeping low battery,Facilities
+342,342,Load balancer health check failing,IT
+343,343,Brand asset download permission needed,Media and communications
+344,344,Tea supplies running low,Facilities
+345,345,"Market segmentation analysis needed for new industry vertical — require research, competitive analysis, personas, messaging, material adaptation, investment estimate, and go-to-market strategy.",Branding and Marketing
+346,346,Security protocol training needed,Facilities
+347,347,Conference room projector bulb burnt,Facilities
+348,348,Touchpad gestures stopped functioning,IT
+349,349,We missed the press release deadline for the product launch. Please escalate to PR and branding leads for urgent approval and distribution.,Branding and Marketing
+350,350,Email thread conversation view broken,IT
+351,351,Firewall blocking internal applications,IT
+352,352,Building access hours extension request,Facilities
+353,353,The ad copies published online don’t match the messaging we finalized in the campaign brief. Please investigate with the content and brand teams.,Branding and Marketing
+354,354,Mouse cursor jumping randomly,IT
+355,355,Database migration script errors,IT
+356,356,Garbage disposal area overflow,Facilities
+357,357,Ethernet cable connection unstable,IT
+358,358,Keyboard tray not sliding smoothly,Facilities
+359,359,Product launch announcement coordination,Media and communications
+360,360,Audience demographics data missing,Media and communications
+361,361,Proxy authentication required popup keeps appearing,IT
+362,362,Ventilation fan not operating,Facilities
+363,363,Video quality degraded after upload,Media and communications
+364,364,Employee ID card not issued after joining,HR
+365,365,Gratuity calculation query,HR
+366,366,Whistleblower policy protection inquiry,HR
+367,367,Laptop lid close not triggering sleep mode,IT
+368,368,Media kit materials need refreshing,Media and communications
+369,369,Cannot install software due to admin restrictions,IT
+370,370,Cleaning supplies for spill,Facilities
+371,371,Special allowance removed without notice,HR
+372,372,Content calendar sync error,Media and communications
+373,373,Bandwidth throttling affecting downloads,IT
+374,374,Affiliate commission calculation dispute,Media and communications
+375,375,Engagement rate calculation seems incorrect,Media and communications
+376,376,Lost and found item claim,Facilities
+377,377,Conversion tracking pixel not firing,Media and communications
+378,378,Second monitor flickering intermittently,IT
+379,379,Giveaway winner selection transparency,Media and communications
+380,380,Salary account change request not processed,HR
+381,381,Brand guidelines document needs updating,Media and communications
+382,382,Laptop overheating and shutting down,IT
+383,383,Trash bin collection frequency increase needed,Facilities
+384,384,Backup software failing with error code,IT
+385,385,Photoshoot scheduling and coordination,Media and communications
+386,386,CRM contact import failed,Media and communications
+387,387,Parking lot lighting inadequate,Facilities
+388,388,Image resolution too low for print,Media and communications
+389,389,Custom dashboard widget not displaying,Media and communications
+390,390,Laminating machine overheating,Facilities
+391,391,Video hosting platform bandwidth limit,Media and communications
+392,392,Dependent addition to medical policy,HR
+393,393,IMAP connection timeout errors,IT
+394,394,Emergency assembly point unclear,Facilities
+395,395,Broken window pane in building facade,Facilities
+396,396,Visitor parking instructions needed,Facilities
+397,397,Seating arrangement change request,Facilities
+398,398,Manager behavior feedback escalation,HR
+399,399,Team dynamics conflict resolution,HR
+400,400,Child education allowance not credited,HR
+401,401,QoS policy not prioritizing traffic correctly,IT
+402,402,OAuth token refresh failing for integration,Media and communications
+403,403,Affiliate link tracking not working,Media and communications
+404,404,Payment gateway transaction error,Media and communications
+405,405,Pin post feature not working on page,Media and communications
+406,406,Office chair gas lift cylinder failed,Facilities
+407,407,Insurance claim reimbursement pending,HR
+408,408,Cannot access cloud storage from office network,IT
+409,409,Closed captioning compliance requirement,Media and communications
+410,410,Terminal server login denied,IT
+411,411,Recycling bins not emptied regularly,Facilities
+412,412,Overtime hours not reflected in leave system,HR
+413,413,Remote access VPN split tunneling broken,IT
+414,414,Community management guidelines unclear,Media and communications
+415,415,Application compatibility issue with Windows 11,IT
+416,416,Attendance regularization request pending,HR
+417,417,Login credentials not working after password change,IT
+418,418,Creative brief template access,Media and communications
+419,419,Provident fund contribution mismatch,HR
+420,420,Laptop screen showing artifacts,IT
+421,421,Mailbox quota exceeded warning,IT
+422,422,Privacy concern about open workspace,Facilities
+423,423,Transport facility route change request,HR
+424,424,Blog post images not displaying correctly,Media and communications
+425,425,Unauthorized person in restricted area,Facilities
+426,426,Mobile device not syncing emails,IT
+427,427,Audio sync issue in uploaded video,Media and communications
+428,428,Grievance redressal committee meeting request,HR
+429,429,Paper towel dispenser empty in pantry,Facilities
+430,430,Employee assistance program access,HR
+431,431,Joining bonus not credited as per offer letter,HR
+432,432,Restroom hand dryer not working,Facilities
+433,433,VLAN configuration causing connectivity issues,IT
+434,434,Internet connection drops every 30 minutes,IT
+435,435,Graphics driver causing screen flickering,IT
+436,436,Night shift differential not applied,HR
+437,437,SSL certificate expiring soon warning,Media and communications
+438,438,Hostile work environment documentation,HR
+439,439,First aid kit supplies depleted,Facilities
+440,440,Desk assignment for new joinee,Facilities
+441,441,Creative variant underperforming significantly,Media and communications
+442,442,Ad campaign budget pacing too fast,Media and communications
+443,443,Signage fallen off wall in lobby,Facilities
+444,444,Database connection pool exhausted,IT
+445,445,Arrears payment pending from last quarter,HR
+446,446,Backlink profile report outdated,Media and communications
+447,447,Lockdown procedure clarification,Facilities
+448,448,Asset return acknowledgement missing,HR
+449,449,USB devices not recognized,IT
+450,450,Microwave oven in pantry not heating,Facilities
+451,451,Shredder jammed with paper,Facilities
+452,452,Maternity leave duration calculation incorrect,HR
+453,453,Perimeter fence damage reported,Facilities
+454,454,Press release distribution list outdated,Media and communications
+455,455,High latency on video conferencing,IT
+456,456,Variable pay component missing from CTC,HR
+457,457,Desk height adjustment mechanism stuck,Facilities
+458,458,Antivirus blocking legitimate application,IT
+459,459,Workspace sanitization after illness,Facilities
+460,460,Coffee machine not dispensing properly,Facilities
+461,461,Sabbatical leave policy eligibility,HR
+462,462,Network scanner not discovering devices,IT
+463,463,Leave application stuck in pending status,HR
+464,464,Service agreement bond clarity needed,HR
+465,465,Monitor arm mounting bracket loose,Facilities
+466,466,Ice maker not producing ice,Facilities
+467,467,Graphic export settings incorrect,Media and communications
+468,468,CCTV footage retrieval request,Facilities
+469,469,Archive content recovery request,Media and communications
+470,470,Scanner not feeding pages correctly,IT
+471,471,Coat rack fell off wall,Facilities
+472,472,"Quarterly digital marketing campaign performance review shows our cost per acquisition increased 42% while conversion rates dropped. Need comprehensive audit of targeting parameters, keyword strategy, ad copy variations, and landing page performance.",Branding and Marketing
+473,473,Leave carryover to next year not processed,HR
+474,474,Visitor management system login issue,Facilities
+475,475,Public holiday not marked in attendance,HR
+476,476,Event promotion timeline behind schedule,Media and communications
+477,477,Brand mention sentiment negative trend,Media and communications
+478,478,Retaliation after complaint filed,HR
+479,479,Content backup restore needed,Media and communications
+480,480,Half-day leave option not available in system,HR
+481,481,Browser cached old credentials causing login issues,IT
+482,482,Multi-factor authentication app not syncing,IT
+483,483,Annual compensation statement not available,HR
+484,484,Income tax form 16 not generated,HR
+485,485,Influencer performance metrics unavailable,Media and communications
+486,486,Salary slip download link broken,HR
+487,487,Facebook page post scheduled but not published,Media and communications
+488,488,Targeting audience segment not available,Media and communications
+489,489,Bonus payment not received as announced,HR
+490,490,Office chair armrest broken,Facilities
+491,491,Parking garage gate not opening,Facilities
+492,492,Leave approval notification not received,HR
+493,493,Chat widget not appearing on website,Media and communications
+494,494,Study leave for higher education,HR
+495,495,Deduction for notice period recovery incorrect,HR
+496,496,Skill development program nomination,HR
+497,497,Out of office auto-reply not working,IT
+498,498,Blocked by corporate firewall policy,IT
+499,499,Office relocation within building,Facilities
+500,500,Canva template export failing,Media and communications
+501,501,A/B test results not statistically significant,Media and communications
+502,502,Sponsored post boost payment failed,Media and communications
+503,503,Salary credited with incorrect amount,HR
+504,504,Laptop not charging when plugged in,IT
+505,505,Offer letter acceptance deadline extension request,HR
+506,506,Access token invalid for API gateway,IT
+507,507,Crisis communication response protocol,Media and communications
+508,508,Timesheet submission deadline passed,HR
+509,509,"Email marketing database hygiene issue detected — bounce rate at 23%, sender reputation damaged. Need list cleaning, re-engagement campaigns, double opt-in, segmentation, and automation strategy.",Branding and Marketing
+510,510,Meeting invites showing wrong timezone,IT
+511,511,Policy document access restricted,HR
+512,512,Content takedown request received,Media and communications
+513,513,MAC address filtering blocking device,IT
+514,514,Meeting room booking conflict resolution,Facilities
+515,515,Intercom system not working,Facilities
+516,516,Instagram Business API connection lost,Media and communications
+517,517,Cannot access shared drive with credentials,IT
+518,518,Air conditioning not cooling in meeting room,Facilities
+519,520,Software update stuck at 45 percent,IT
+520,521,Keyboard keys sticking or not responding,IT
+521,522,Fire alarm testing scheduled notification,Facilities
+522,523,Performance incentive amount discrepancy,HR
+523,524,Ad network account suspended,Media and communications
+524,525,SEO performance has dropped sharply after the latest website redesign — need marketing analytics to audit and fix this ASAP.,Branding and Marketing
+525,526,"Customer loyalty program needs overhaul — low participation, confusing structure. Need redesign, reward optimization, marketing relaunch, app integration, and financial impact analysis.",Branding and Marketing
+526,527,Conference table wobbling unstable,Facilities
+527,528,Electrical outlet sparking in workstation,Facilities
+528,529,Publishing workflow approval stuck,Media and communications
+529,530,Plagiarism accusation investigation,Media and communications
+530,531,Virtual machine won't start,IT
+531,532,Alarm system false trigger investigation,Facilities
+532,533,Wireless signal strength poor in conference room,IT
+533,534,Cannot apply for leave during blackout period,HR
+534,535,Git push failing with authentication error,IT
+535,536,Internal job posting application status,HR
+536,537,Reporting manager change in system not updated,HR
+537,538,Analytics dashboard showing zero data,Media and communications
+538,539,Relocation allowance not added to salary,HR
+539,540,Locker assignment for employee,Facilities
+540,541,File format compatibility issue,Media and communications
+541,542,Frontend build fails after dependency update ,COI
+542,543,React app shows blank screen in production ,COI
+543,544,CSS not loading correctly on mobile devices ,COI
+544,545,API integration returning CORS errors ,COI
+545,546,Next.js SSR hydration mismatch warning ,COI
+546,547,Website performance drops after adding analytics script ,COI
+547,548,Broken links appearing after recent deployment ,COI
+548,549,OAuth login redirect loop issue ,COI
+549,550,Form submission not triggering backend API,COI
+550,551,UI layout breaks on Safari browser ,COI
+551,552,Microservice failing health checks intermittently ,COI
+552,553,Database migration caused rollback errors ,COI
+553,554,High latency observed in backend API ,COI
+554,555,Kafka consumer lag increasing rapidly ,COI
+555,556,Memory leak suspected in production service ,COI
+556,557,Unit tests failing only in CI pipeline ,COI
+557,558,Redis cache invalidation not working as expected ,COI
+558,559,Service-to-service authentication failing ,COI
+559,560,Deadlock detected in concurrent processing module ,COI
+560,561,API versioning strategy clarification needed ,COI
+561,562,Model accuracy dropped after retraining ,COI
+562,563,Inference latency too high for real-time use ,COI
+563,564,Dataset imbalance affecting predictions ,COI
+564,565,GPU out-of-memory error during training ,COI
+565,566,Need guidance on feature engineering approach ,COI
+566,567,Model deployment failing on Kubernetes ,COI
+567,568,Evaluation metrics inconsistent across runs ,COI
+568,569,Prompt tuning not improving LLM responses ,COI
+569,570,Need help selecting transformer architecture ,COI
+570,571,Vector database search results seem irrelevant ,COI
+571,572,Frontend build fails after dependency update ,COI
+572,573,React app shows blank screen in production ,COI
+573,574,CSS not loading correctly on mobile devices ,COI
+574,575,API integration returning CORS errors ,COI
+575,576,Next.js SSR hydration mismatch warning ,COI
+576,577,Website performance drops after adding analytics script ,COI
+577,578,Broken links appearing after recent deployment ,COI
+578,579,OAuth login redirect loop issue ,COI
+579,580,Form submission not triggering backend API ,COI
+580,581,UI layout breaks on Safari browser ,COI
+581,582,Microservice failing health checks intermittently ,COI
+582,583,Database migration caused rollback errors ,COI
+583,584,High latency observed in backend API ,COI
+584,585,Kafka consumer lag increasing rapidly ,COI
+585,586,Memory leak suspected in production service ,COI
+586,587,Unit tests failing only in CI pipeline ,COI
+587,588,Redis cache invalidation not working as expected ,COI
+588,589,Service-to-service authentication failing ,COI
+589,590,Deadlock detected in concurrent processing module ,COI
+590,591,API versioning strategy clarification needed ,COI
+591,592,Model accuracy dropped after retraining ,COI
+592,593,High latency observed in backend API ,COI
+593,594,Kafka consumer lag increasing rapidly ,COI
+594,595,Memory leak suspected in production service ,COI
+595,596,Unit tests failing only in CI pipeline ,COI
+596,597,Redis cache invalidation not working as expected ,COI
+597,598,Service-to-service authentication failing ,COI
+598,599,Deadlock detected in concurrent processing module ,COI
+599,600,API versioning strategy clarification needed ,COI
+600,601,Model accuracy dropped after retraining ,COI
+601,602,Inference latency too high for real-time use ,COI
+602,603,Dataset imbalance affecting predictions ,COI
+603,604,GPU out-of-memory error during training ,COI
+604,605,Need guidance on feature engineering approach ,COI
+605,606,Model deployment failing on Kubernetes ,COI
+606,607,Evaluation metrics inconsistent across runs ,COI
+607,608,Prompt tuning not improving LLM responses ,COI
+608,609,Need help selecting transformer architecture ,COI
+609,610,Vector database search results seem irrelevant ,COI
+610,611,Frontend build fails after dependency update ,COI
+611,612,React app shows blank screen in production ,COI
+612,613,CSS not loading correctly on mobile devices ,COI
+613,614,API integration returning CORS errors,COI
+614,615,Next.js SSR hydration mismatch warning,COI
+615,616,Website performance drops after adding analytics script,COI
+616,617,Broken links appearing after recent deployment ,COI
+617,618,OAuth login redirect loop issue ,COI
+618,619,Form submission not triggering backend API ,COI
+619,620,UI layout breaks on Safari browser ,COI
+620,621,Microservice failing health checks intermittently ,COI
+621,622,Database migration caused rollback errors ,COI
+622,623,High latency observed in backend API ,COI
+623,624,Kafka consumer lag increasing rapidly ,COI
+624,625,Memory leak suspected in production service ,COI
+625,626,Unit tests failing only in CI pipeline ,COI
+626,627,Redis cache invalidation not working as expected ,COI
+627,628,Service-to-service authentication failing ,COI
+628,629,API versioning strategy clarification needed ,COI
+629,630,Model accuracy dropped after retraining ,COI
+630,631,Inference latency too high for real-time use ,COI
+631,632,Dataset imbalance affecting predictions ,COI
+632,633,GPU out-of-memory error during training ,COI
+633,634,Need guidance on feature engineering approach,COI
+634,635,Model deployment failing on Kubernetes ,COI
+635,636,Evaluation metrics inconsistent across runs ,COI
+636,637,Prompt tuning not improving LLM responses ,COI
+637,638,Need help selecting transformer architecture ,COI
+638,639,Vector database search results seem irrelevant ,COI
+639,640,Frontend build fails after dependency update ,COI
+640,641,React app shows blank screen in production ,COI
+641,642,CSS not loading correctly on mobile devices ,COI
+642,643,API integration returning CORS errors ,COI
+643,644,Next.js SSR hydration mismatch warning ,COI
+644,645,Website performance drops after adding analytics script ,COI
+645,646,Broken links appearing after recent deployment ,COI
+646,647,OAuth login redirect loop issue ,COI
+647,648,Form submission not triggering backend API ,COI
+648,649,UI layout breaks on Safari browser,COI
+649,650,Microservice failing health checks intermittently ,COI
+650,651,Database migration caused rollback errors ,COI
+651,652,High latency observed in backend API ,COI
+652,653,Kafka consumer lag increasing rapidly ,COI
+653,654,Memory leak suspected in production service ,COI
+654,655,Unit tests failing only in CI pipeline ,COI
+655,656,Redis cache invalidation not working as expected,COI
+656,657,Service-to-service authentication failing ,COI
+657,658,API versioning strategy clarification needed ,COI
+658,659,Model accuracy dropped after retraining ,COI
+659,660,Inference latency too high for real-time use ,COI
+660,661,Dataset imbalance affecting predictions,COI
+661,662,GPU out-of-memory error during training (,COI
+662,663,Need guidance on feature engineering approach ,COI
+663,664,Model deployment failing on Kubernetes ,COI
+664,665,Evaluation metrics inconsistent across runs (,COI
+665,666,Prompt tuning not improving LLM responses ,COI
+666,667,Need help selecting transformer architecture ,COI
+667,668,Vector database search results seem irrelevant ,COI
+668,669,Frontend build fails after dependency update ,COI
+669,670,React app shows blank screen in production ,COI
+670,671,CSS not loading correctly on mobile devices ,COI
+671,672,API integration returning CORS errors ,COI
+672,673,Next.js SSR hydration mismatch warning ,COI
+673,674,Website performance drops after adding analytics script ,COI
+674,675,Broken links appearing after recent deployment ,COI
+675,676,OAuth login redirect loop issue ,COI
+676,677,Form submission not triggering backend API ,COI
+677,678,UI layout breaks on Safari browser ,COI
+678,679,Microservice failing health checks intermittently ,COI
+679,680,Database migration caused rollback errors ,COI
+680,681,High latency observed in backend API ,COI
+681,682,Kafka consumer lag increasing rapidly ,COI
+682,683,Memory leak suspected in production service ,COI
+683,684,Unit tests failing only in CI pipeline ,COI
+684,685,Redis cache invalidation not working as expected ,COI
+685,686,Service-to-service authentication failing ,COI
+686,687,Deadlock detected in concurrent processing module ,COI
+687,688,API versioning strategy clarification needed ,COI
+688,689,Model accuracy dropped after retraining ,COI
+689,690,Student is unable to log in to the training portal after enrollment,Trainings
+690,691,Batch start date has changed but students were not informed,Trainings
+691,692,Live class link is not working for today’s session,Trainings
+692,693,Recorded training videos are buffering continuously,Trainings
+693,694,Assignments are missing from the student dashboard,Trainings
+694,695,Unable to mark attendance for live training sessions,Trainings
+695,696,Students cannot submit assignments before the deadline,Trainings
+696,697,Training curriculum needs to be updated for the new cohort,Trainings
+697,698,Student session gets disconnected frequently during classes,Trainings
+698,699,Certificates are not generated after course completion,Trainings
+699,700,Feedback form does not load after session completion,Trainings
+700,701,Mentor cannot view assigned students,Trainings
+701,702,Training lab environment is not resetting properly,Trainings
+702,703,Late-joining students need access to previous recordings,Trainings
+703,704,Final project evaluation criteria is unclear,Trainings
+704,705,Mismatch between advertised syllabus and delivered content,Trainings
+705,706,Training VM crashes during hands-on labs,Trainings
+706,707,Batch-wise progress report download is failing,Trainings
+707,708,Students confused about prerequisites for advanced module,Trainings
+708,709,"Instructor unavailable, need to reschedule session",Trainings
+709,710,Auto-grader gives incorrect scores,Trainings
+710,711,Students cannot clone starter repository,Trainings
+711,712,Assessment results not visible to instructors,Trainings
+712,713,Student requesting deadline extension,Trainings
+713,714,Need to migrate training data to new LMS,Trainings
+714,715,Duplicate notifications sent to students,Trainings
+715,716,Live class recording has no audio,Trainings
+716,717,Training portal slows during peak hours,Trainings
+717,718,Need to assign mentors to new batch,Trainings
+718,719,Plagiarism warning triggered incorrectly,Trainings
+719,720,Hands-on lab instructions outdated,Trainings
+720,721,Unable to track student engagement metrics,Trainings
+721,722,Need to launch new AI training track,Trainings
+722,723,Students cannot access paid learning resources,Trainings
+723,724,Training sandbox not accessible outside campus,Trainings
+724,725,Need to export training completion report,Trainings
+725,726,Student account disabled accidentally,Trainings
+726,727,Training analytics dashboard shows wrong data,Trainings
+727,728,Students facing issues setting up local environment,Trainings
+728,729,Need to automate batch enrollment,Trainings
+729,730,Instructor cannot upload new material,Trainings
+730,731,Training reminder emails not sent,Trainings
+731,732,Need to schedule mock interviews,Trainings
+732,733,Quiz scores don’t match final grades,Trainings
+733,734,Certificates need updated branding,Trainings
+734,735,Need to track placement readiness,Trainings
+735,736,Students unable to join breakout rooms,Trainings
+736,737,Training access expired earlier than expected,Trainings
+737,738,Need to archive completed batches,Trainings
+738,739,Mentor not responding to student messages,Trainings
+739,740,Students report timezone mismatch in schedule,Trainings
+740,741,Live polls not working during sessions,Trainings
+741,742,Assignment submission confirmation not received,Trainings
+742,743,Need to split batch due to large class size,Trainings
+743,744,Student requests batch transfer,Trainings
+744,745,Trainer unable to start live session,Trainings
+745,746,Training calendar not syncing with email,Trainings
+746,747,Need to reassign instructor for a module,Trainings
+747,748,Student dashboard shows incorrect progress,Trainings
+748,749,Need to unlock assessment for reattempt,Trainings
+749,750,Lab credentials expired mid-session,Trainings
+750,751,Training announcements not visible to students,Trainings
+751,752,Need to issue provisional certificates,Trainings
+752,753,Student unable to download course material,Trainings
+753,754,Mentor feedback not visible to students,Trainings
+754,755,Training platform not supported on mobile,Trainings
+755,756,Need to create capstone project guidelines,Trainings
+756,757,Students unable to join discussion forum,Trainings
+757,758,Need to reset student password manually,Trainings
+758,759,Training reports needed for management review,Trainings
+759,760,Instructor cannot access evaluation tools,Trainings
+760,761,Need to add guest lecturer to training portal,Trainings
+761,762,Student attendance incorrectly marked absent,Trainings
+762,763,Need to update training FAQs,Trainings
+763,764,Placement training sessions overlapping,Trainings
+764,765,Student requesting course pause option,Trainings
+765,766,Need to bulk upload students,Trainings
+766,767,Training videos missing subtitles,Trainings
+767,768,Need to lock grades after final submission,Trainings
+768,769,Student confused about certification criteria,Trainings
+769,770,Training portal showing maintenance error,Trainings
+770,771,Need to generate batch completion summary,Trainings
+771,772,Instructor feedback form not saving,Trainings
+772,773,Students unable to access coding lab,Trainings
+773,774,Need to schedule revision sessions,Trainings
+774,775,Training emails going to spam,Trainings
+775,776,Need to integrate LMS with HR system,Trainings
+776,777,Student reports duplicate certificates,Trainings
+777,778,Training chat feature not working,Trainings
+778,779,Need to assign peer reviewers,Trainings
+779,780,Students cannot see mentor announcements,Trainings
+780,781,Training evaluation deadline mismatch,Trainings
+781,782,Need to extend training access period,Trainings
+782,783,Student requests course withdrawal,Trainings
+783,784,Need to anonymize student data for reports,Trainings
+784,785,Instructor cannot view plagiarism reports,Trainings
+785,786,Training portal UI broken on tablets,Trainings
+786,787,Need to generate alumni access,Trainings
+787,788,Students unable to submit feedback,Trainings
+788,789,Need to update training branding,Trainings
+789,790,Mentor allocation algorithm not working,Trainings
+790,791,Need to schedule certification exam,Trainings
+791,792,Training completion status incorrect,Trainings
+792,793,Students facing login captcha loop,Trainings
+793,794,Need to add new training coordinator,Trainings
+794,795,Instructor session recordings missing,Trainings
+795,796,Need to reissue certificates with corrections,Trainings
+796,797,Student requests learning path guidance,Trainings

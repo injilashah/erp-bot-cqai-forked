@@ -1,0 +1,258 @@
+id,query,department
+542,Frontend build fails after dependency update ,COI
+543,React app shows blank screen in production ,COI
+544,CSS not loading correctly on mobile devices ,COI
+545,API integration returning CORS errors ,COI
+546,Next.js SSR hydration mismatch warning ,COI
+547,Website performance drops after adding analytics script ,COI
+548,Broken links appearing after recent deployment ,COI
+549,OAuth login redirect loop issue ,COI
+550,Form submission not triggering backend API,COI
+551,UI layout breaks on Safari browser ,COI
+552,Microservice failing health checks intermittently ,COI
+553,Database migration caused rollback errors ,COI
+554,High latency observed in backend API ,COI
+555,Kafka consumer lag increasing rapidly ,COI
+556,Memory leak suspected in production service ,COI
+557,Unit tests failing only in CI pipeline ,COI
+558,Redis cache invalidation not working as expected ,COI
+559,Service-to-service authentication failing ,COI
+560,Deadlock detected in concurrent processing module ,COI
+561,API versioning strategy clarification needed ,COI
+562,Model accuracy dropped after retraining ,COI
+563,Inference latency too high for real-time use ,COI
+564,Dataset imbalance affecting predictions ,COI
+565,GPU out-of-memory error during training ,COI
+566,Need guidance on feature engineering approach ,COI
+567,Model deployment failing on Kubernetes ,COI
+568,Evaluation metrics inconsistent across runs ,COI
+569,Prompt tuning not improving LLM responses ,COI
+570,Need help selecting transformer architecture ,COI
+571,Vector database search results seem irrelevant ,COI
+572,Frontend build fails after dependency update ,COI
+573,React app shows blank screen in production ,COI
+574,CSS not loading correctly on mobile devices ,COI
+575,API integration returning CORS errors ,COI
+576,Next.js SSR hydration mismatch warning ,COI
+577,Website performance drops after adding analytics script ,COI
+578,Broken links appearing after recent deployment ,COI
+579,OAuth login redirect loop issue ,COI
+580,Form submission not triggering backend API ,COI
+581,UI layout breaks on Safari browser ,COI
+582,Microservice failing health checks intermittently ,COI
+583,Database migration caused rollback errors ,COI
+584,High latency observed in backend API ,COI
+585,Kafka consumer lag increasing rapidly ,COI
+586,Memory leak suspected in production service ,COI
+587,Unit tests failing only in CI pipeline ,COI
+588,Redis cache invalidation not working as expected ,COI
+589,Service-to-service authentication failing ,COI
+590,Deadlock detected in concurrent processing module ,COI
+591,API versioning strategy clarification needed ,COI
+592,Model accuracy dropped after retraining ,COI
+593,High latency observed in backend API ,COI
+594,Kafka consumer lag increasing rapidly ,COI
+595,Memory leak suspected in production service ,COI
+596,Unit tests failing only in CI pipeline ,COI
+597,Redis cache invalidation not working as expected ,COI
+598,Service-to-service authentication failing ,COI
+599,Deadlock detected in concurrent processing module ,COI
+600,API versioning strategy clarification needed ,COI
+601,Model accuracy dropped after retraining ,COI
+602,Inference latency too high for real-time use ,COI
+603,Dataset imbalance affecting predictions ,COI
+604,GPU out-of-memory error during training ,COI
+605,Need guidance on feature engineering approach ,COI
+606,Model deployment failing on Kubernetes ,COI
+607,Evaluation metrics inconsistent across runs ,COI
+608,Prompt tuning not improving LLM responses ,COI
+609,Need help selecting transformer architecture ,COI
+610,Vector database search results seem irrelevant ,COI
+611,Frontend build fails after dependency update ,COI
+612,React app shows blank screen in production ,COI
+613,CSS not loading correctly on mobile devices ,COI
+614,API integration returning CORS errors,COI
+615,Next.js SSR hydration mismatch warning,COI
+616,Website performance drops after adding analytics script,COI
+617,Broken links appearing after recent deployment ,COI
+618,OAuth login redirect loop issue ,COI
+619,Form submission not triggering backend API ,COI
+620,UI layout breaks on Safari browser ,COI
+621,Microservice failing health checks intermittently ,COI
+622,Database migration caused rollback errors ,COI
+623,High latency observed in backend API ,COI
+624,Kafka consumer lag increasing rapidly ,COI
+625,Memory leak suspected in production service ,COI
+626,Unit tests failing only in CI pipeline ,COI
+627,Redis cache invalidation not working as expected ,COI
+628,Service-to-service authentication failing ,COI
+629,API versioning strategy clarification needed ,COI
+630,Model accuracy dropped after retraining ,COI
+631,Inference latency too high for real-time use ,COI
+632,Dataset imbalance affecting predictions ,COI
+633,GPU out-of-memory error during training ,COI
+634,Need guidance on feature engineering approach,COI
+635,Model deployment failing on Kubernetes ,COI
+636,Evaluation metrics inconsistent across runs ,COI
+637,Prompt tuning not improving LLM responses ,COI
+638,Need help selecting transformer architecture ,COI
+639,Vector database search results seem irrelevant ,COI
+640,Frontend build fails after dependency update ,COI
+641,React app shows blank screen in production ,COI
+642,CSS not loading correctly on mobile devices ,COI
+643,API integration returning CORS errors ,COI
+644,Next.js SSR hydration mismatch warning ,COI
+645,Website performance drops after adding analytics script ,COI
+646,Broken links appearing after recent deployment ,COI
+647,OAuth login redirect loop issue ,COI
+648,Form submission not triggering backend API ,COI
+649,UI layout breaks on Safari browser,COI
+650,Microservice failing health checks intermittently ,COI
+651,Database migration caused rollback errors ,COI
+652,High latency observed in backend API ,COI
+653,Kafka consumer lag increasing rapidly ,COI
+654,Memory leak suspected in production service ,COI
+655,Unit tests failing only in CI pipeline ,COI
+656,Redis cache invalidation not working as expected,COI
+657,Service-to-service authentication failing ,COI
+658,API versioning strategy clarification needed ,COI
+659,Model accuracy dropped after retraining ,COI
+660,Inference latency too high for real-time use ,COI
+661,Dataset imbalance affecting predictions,COI
+662,GPU out-of-memory error during training (,COI
+663,Need guidance on feature engineering approach ,COI
+664,Model deployment failing on Kubernetes ,COI
+665,Evaluation metrics inconsistent across runs (,COI
+666,Prompt tuning not improving LLM responses ,COI
+667,Need help selecting transformer architecture ,COI
+668,Vector database search results seem irrelevant ,COI
+669,Frontend build fails after dependency update ,COI
+670,React app shows blank screen in production ,COI
+671,CSS not loading correctly on mobile devices ,COI
+672,API integration returning CORS errors ,COI
+673,Next.js SSR hydration mismatch warning ,COI
+674,Website performance drops after adding analytics script ,COI
+675,Broken links appearing after recent deployment ,COI
+676,OAuth login redirect loop issue ,COI
+677,Form submission not triggering backend API ,COI
+678,UI layout breaks on Safari browser ,COI
+679,Microservice failing health checks intermittently ,COI
+680,Database migration caused rollback errors ,COI
+681,High latency observed in backend API ,COI
+682,Kafka consumer lag increasing rapidly ,COI
+683,Memory leak suspected in production service ,COI
+684,Unit tests failing only in CI pipeline ,COI
+685,Redis cache invalidation not working as expected ,COI
+686,Service-to-service authentication failing ,COI
+687,Deadlock detected in concurrent processing module ,COI
+688,API versioning strategy clarification needed ,COI
+689,Model accuracy dropped after retraining ,COI
+690,Student is unable to log in to the training portal after enrollment,Trainings
+691,Batch start date has changed but students were not informed,Trainings
+692,Live class link is not working for today’s session,Trainings
+693,Recorded training videos are buffering continuously,Trainings
+694,Assignments are missing from the student dashboard,Trainings
+695,Unable to mark attendance for live training sessions,Trainings
+696,Students cannot submit assignments before the deadline,Trainings
+697,Training curriculum needs to be updated for the new cohort,Trainings
+698,Student session gets disconnected frequently during classes,Trainings
+699,Certificates are not generated after course completion,Trainings
+700,Feedback form does not load after session completion,Trainings
+701,Mentor cannot view assigned students,Trainings
+702,Training lab environment is not resetting properly,Trainings
+703,Late-joining students need access to previous recordings,Trainings
+704,Final project evaluation criteria is unclear,Trainings
+705,Mismatch between advertised syllabus and delivered content,Trainings
+706,Training VM crashes during hands-on labs,Trainings
+707,Batch-wise progress report download is failing,Trainings
+708,Students confused about prerequisites for advanced module,Trainings
+709,"Instructor unavailable, need to reschedule session",Trainings
+710,Auto-grader gives incorrect scores,Trainings
+711,Students cannot clone starter repository,Trainings
+712,Assessment results not visible to instructors,Trainings
+713,Student requesting deadline extension,Trainings
+714,Need to migrate training data to new LMS,Trainings
+715,Duplicate notifications sent to students,Trainings
+716,Live class recording has no audio,Trainings
+717,Training portal slows during peak hours,Trainings
+718,Need to assign mentors to new batch,Trainings
+719,Plagiarism warning triggered incorrectly,Trainings
+720,Hands-on lab instructions outdated,Trainings
+721,Unable to track student engagement metrics,Trainings
+722,Need to launch new AI training track,Trainings
+723,Students cannot access paid learning resources,Trainings
+724,Training sandbox not accessible outside campus,Trainings
+725,Need to export training completion report,Trainings
+726,Student account disabled accidentally,Trainings
+727,Training analytics dashboard shows wrong data,Trainings
+728,Students facing issues setting up local environment,Trainings
+729,Need to automate batch enrollment,Trainings
+730,Instructor cannot upload new material,Trainings
+731,Training reminder emails not sent,Trainings
+732,Need to schedule mock interviews,Trainings
+733,Quiz scores don’t match final grades,Trainings
+734,Certificates need updated branding,Trainings
+735,Need to track placement readiness,Trainings
+736,Students unable to join breakout rooms,Trainings
+737,Training access expired earlier than expected,Trainings
+738,Need to archive completed batches,Trainings
+739,Mentor not responding to student messages,Trainings
+740,Students report timezone mismatch in schedule,Trainings
+741,Live polls not working during sessions,Trainings
+742,Assignment submission confirmation not received,Trainings
+743,Need to split batch due to large class size,Trainings
+744,Student requests batch transfer,Trainings
+745,Trainer unable to start live session,Trainings
+746,Training calendar not syncing with email,Trainings
+747,Need to reassign instructor for a module,Trainings
+748,Student dashboard shows incorrect progress,Trainings
+749,Need to unlock assessment for reattempt,Trainings
+750,Lab credentials expired mid-session,Trainings
+751,Training announcements not visible to students,Trainings
+752,Need to issue provisional certificates,Trainings
+753,Student unable to download course material,Trainings
+754,Mentor feedback not visible to students,Trainings
+755,Training platform not supported on mobile,Trainings
+756,Need to create capstone project guidelines,Trainings
+757,Students unable to join discussion forum,Trainings
+758,Need to reset student password manually,Trainings
+759,Training reports needed for management review,Trainings
+760,Instructor cannot access evaluation tools,Trainings
+761,Need to add guest lecturer to training portal,Trainings
+762,Student attendance incorrectly marked absent,Trainings
+763,Need to update training FAQs,Trainings
+764,Placement training sessions overlapping,Trainings
+765,Student requesting course pause option,Trainings
+766,Need to bulk upload students,Trainings
+767,Training videos missing subtitles,Trainings
+768,Need to lock grades after final submission,Trainings
+769,Student confused about certification criteria,Trainings
+770,Training portal showing maintenance error,Trainings
+771,Need to generate batch completion summary,Trainings
+772,Instructor feedback form not saving,Trainings
+773,Students unable to access coding lab,Trainings
+774,Need to schedule revision sessions,Trainings
+775,Training emails going to spam,Trainings
+776,Need to integrate LMS with HR system,Trainings
+777,Student reports duplicate certificates,Trainings
+778,Training chat feature not working,Trainings
+779,Need to assign peer reviewers,Trainings
+780,Students cannot see mentor announcements,Trainings
+781,Training evaluation deadline mismatch,Trainings
+782,Need to extend training access period,Trainings
+783,Student requests course withdrawal,Trainings
+784,Need to anonymize student data for reports,Trainings
+785,Instructor cannot view plagiarism reports,Trainings
+786,Training portal UI broken on tablets,Trainings
+787,Need to generate alumni access,Trainings
+788,Students unable to submit feedback,Trainings
+789,Need to update training branding,Trainings
+790,Mentor allocation algorithm not working,Trainings
+791,Need to schedule certification exam,Trainings
+792,Training completion status incorrect,Trainings
+793,Students facing login captcha loop,Trainings
+794,Need to add new training coordinator,Trainings
+795,Instructor session recordings missing,Trainings
+796,Need to reissue certificates with corrections,Trainings
+797,Student requests learning path guidance,Trainings
+

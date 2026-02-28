@@ -1,0 +1,86 @@
+[
+    {
+      "user_input": "What is the purpose of unit testing according to CQAI's testing strategies?",
+      "reference": "Unit testing verifies small units of code (functions, classes) behave correctly in isolation. Tests should be deterministic and fast, mock external dependencies, and each unit test should assert one behavior.",
+      "reference_contexts": [
+        "Goal: Verify small units of code (functions, classes) behave correctly in isolation. Principles: - Keep tests deterministic and fast. - Mock external dependencies (DB, network, file system) using fixtures and stubs. - Each unit test should assert one behavior. Checklist: - Tests exist for every public function/method. - Edge cases and exceptions are tested.",
+        "- Mock external dependencies (DB, network, file system) using fixtures and stubs. - Each unit test should assert one behavior. Checklist: - Tests exist for every public function/method. - Edge cases and exceptions are tested. - Code coverage targets are defined (e.g., 70–90% depending on criticality). - Tests run locally and within CI on every commit.",
+        "- Edge cases and exceptions are tested. - Code coverage targets are defined (e.g., 70–90% depending on criticality). - Tests run locally and within CI on every commit. Example test case (pseudo): - Name: test_calculate_discount_zero_items - Arrange: cart with zero items - Act: call calculate_discount(cart) - Assert: returned discount == 0"
+      ]
+    },
+    {
+      "user_input": "What are the fairness metrics mentioned in the bias and fairness testing section?",
+      "reference": "Fairness metrics include demographic parity (compare positive rates across groups), equalized odds (compare TPR/FPR across groups), calibration within groups (check score calibration for subgroups), and counterfactual fairness checks where applicable.",
+      "reference_contexts": [
+        "6.2 Fairness metrics. Demographic parity: compare positive rates across groups. Equalized odds: compare TPR/FPR across groups. Calibration within groups: check score calibration for subgroups. Counterfactual fairness checks where applicable. 6.3 Mitigation strategies. Pre-processing: re-sampling, re-weighting, data augmentation.",
+        "Equalized odds: compare TPR/FPR across groups. Calibration within groups: check score calibration for subgroups. Counterfactual fairness checks where applicable. 6.3 Mitigation strategies. Pre-processing: re-sampling, re-weighting, data augmentation. In-processing: fairness-aware learning objectives or constraints. Post-processing: threshold adjustments per-group.",
+        "Counterfactual fairness checks where applicable. 6.3 Mitigation strategies. Pre-processing: re-sampling, re-weighting, data augmentation. In-processing: fairness-aware learning objectives or constraints. Post-processing: threshold adjustments per-group, calibrated score transformations. 6.4 Reporting & documentation"
+      ]
+    },  
+    {
+      "user_input": "What is the role of the Chief Information Security Officer at CQAI?",
+      "reference": "The CISO owns cybersecurity strategy, risk management, and compliance oversight.",
+      "reference_contexts": [
+        "2.1 Roles and Responsibilities. Chief Information Security Officer (CISO): Owns cybersecurity strategy, risk management, and compliance oversight. Data Protection Officer (DPO): Ensures adherence to GDPR, DPDP, CCPA, and privacy legislation. AI Ethics Board: A cross‑functional committee reviewing AI deployment standards, fairness, safety, and model risks.",
+        "Chief Information Security Officer (CISO): Owns cybersecurity strategy, risk management, and compliance oversight. Data Protection Officer (DPO): Ensures adherence to GDPR, DPDP, CCPA, and privacy legislation. AI Ethics Board: A cross‑functional committee reviewing AI deployment standards, fairness, safety, and model risks. Security Engineering Teams: Implement controls for encryption, key management.",
+        "Data Protection Officer (DPO): Ensures adherence to GDPR, DPDP, CCPA, and privacy legislation. AI Ethics Board: A cross‑functional committee reviewing AI deployment standards, fairness, safety, and model risks. Security Engineering Teams: Implement controls for encryption, key management, identity systems, and secure infrastructure. DevOps & Platform Engineering: Own CI/CD pipelines, runtime security."
+      ]
+    },
+    {
+      "user_input": "What are the data classification tiers used at CQAI?",
+      "reference": "Data is classified into four tiers: Tier 1 – Public (marketing assets, public documentation), Tier 2 – Internal (SOPs, team handbooks), Tier 3 – Confidential (customer records, employee information, financial data), Tier 4 – Restricted (highly sensitive PII, biometric data, cryptographic secrets, AI training datasets containing identifiers).",
+      "reference_contexts": [
+        "3.1 Data Classification Framework. Data is classified into four tiers: - Tier 1 – Public: Marketing assets, public documentation. - Tier 2 – Internal: Internal SOPs, team handbooks. - Tier 3 – Confidential: Customer records, employee information, financial data. - Tier 4 – Restricted: Highly sensitive PII, biometric data, cryptographic secrets, AI training datasets containing identifiers.",
+        "Data is classified into four tiers: - Tier 1 – Public: Marketing assets, public documentation. - Tier 2 – Internal: Internal SOPs, team handbooks. - Tier 3 – Confidential: Customer records, employee information, financial data. - Tier 4 – Restricted: Highly sensitive PII, biometric data, cryptographic secrets, AI training datasets containing identifiers. Each tier determines encryption requirements, storage locations.",
+        "- Tier 3 – Confidential: Customer records, employee information, financial data. - Tier 4 – Restricted: Highly sensitive PII, biometric data, cryptographic secrets, AI training datasets containing identifiers. Each tier determines encryption requirements, storage locations, retention timelines, and access restrictions. 3.2 Identity & Access Management (IAM). Enforce least privilege across roles."
+      ]
+    },
+    {
+      "user_input": "What encryption standards does CQAI require for data at rest?",
+      "reference": "CQAI requires AES-256 encryption for all data storage at rest including databases, blob storage, caches, and backups.",
+      "reference_contexts": [
+        "3.3 Encryption Policies. At Rest: AES‑256 for all data storage (databases, blob storage, caches, backups). In Transit: TLS 1.2 or 1.3 for HTTPS, internal RPC, and inter‑service communication. Key Management: Rotate keys every 90 days. Store keys in a dedicated HSM/KMS. Enable automatic envelope encryption. 3.4 Secure API and Microservice Security",
+        "At Rest: AES‑256 for all data storage (databases, blob storage, caches, backups). In Transit: TLS 1.2 or 1.3 for HTTPS, internal RPC, and inter‑service communication. Key Management: Rotate keys every 90 days. Store keys in a dedicated HSM/KMS. Enable automatic envelope encryption. 3.4 Secure API and Microservice Security. JWT validation with short-lived tokens.",
+        "In Transit: TLS 1.2 or 1.3 for HTTPS, internal RPC, and inter‑service communication. Key Management: Rotate keys every 90 days. Store keys in a dedicated HSM/KMS. Enable automatic envelope encryption. 3.4 Secure API and Microservice Security. JWT validation with short-lived tokens. Enforce rate limits and IDS/IPS policies. Input validation and schema enforcement."
+      ]
+    },
+    {
+      "user_input": "What is CQAI's mission statement?",
+      "reference": "To democratize Artificial Intelligence and Quantum Computing by providing world-class training, developing innovative solutions, and conducting impactful research that empowers individuals and organizations in Kashmir and beyond to thrive in the AI-driven future.",
+      "reference_contexts": [
+        "2.2 Our Mission. To democratize Artificial Intelligence and Quantum Computing by providing world-class training, developing innovative solutions, and conducting impactful research that empowers individuals and organizations in Kashmir and beyond to thrive in the AI-driven future. 2.3 Our Vision. To establish Kashmir as a recognized hub for AI and quantum computing excellence.",
+        "To democratize Artificial Intelligence and Quantum Computing by providing world-class training, developing innovative solutions, and conducting impactful research that empowers individuals and organizations in Kashmir and beyond to thrive in the AI-driven future. 2.3 Our Vision. To establish Kashmir as a recognized hub for AI and quantum computing excellence, producing skilled professionals and breakthrough innovations.",
+        "developing innovative solutions, and conducting impactful research that empowers individuals and organizations in Kashmir and beyond to thrive in the AI-driven future. 2.3 Our Vision. To establish Kashmir as a recognized hub for AI and quantum computing excellence, producing skilled professionals and breakthrough innovations that contribute to global technological advancement while addressing local challenges."
+      ]
+    },
+    {
+      "user_input": "When was Chinar Quantum AI formally incorporated?",
+      "reference": "Chinar Quantum AI Private Limited was formally incorporated on 26 June 2024, per records from the Ministry of Corporate Affairs in India, although CQAI began operations in early 2022.",
+      "reference_contexts": [
+        "Founding & Incorporation. Although CQAI began operations in early 2022, the legal entity named Chinar Quantum AI Private Limited was formally incorporated on 26 June 2024, per records from the Ministry of Corporate Affairs in India. As of 28 July 2025, the company is listed as active, with a registered authorized capital of ₹10 lakh and a paid-up capital of ₹10,450.",
+        "Although CQAI began operations in early 2022, the legal entity named Chinar Quantum AI Private Limited was formally incorporated on 26 June 2024, per records from the Ministry of Corporate Affairs in India. As of 28 July 2025, the company is listed as active, with a registered authorized capital of ₹10 lakh and a paid-up capital of ₹10,450. The directors include Towseef Ali Wani and Rizwana Yousf.",
+        "the legal entity named Chinar Quantum AI Private Limited was formally incorporated on 26 June 2024, per records from the Ministry of Corporate Affairs in India. As of 28 July 2025, the company is listed as active, with a registered authorized capital of ₹10 lakh and a paid-up capital of ₹10,450. The directors include Towseef Ali Wani and Rizwana Yousf, and its registered office is in Srinagar, Jammu & Kashmir."
+      ]
+    },
+    {
+      "user_input": "What is the duration of the Machine Learning Fundamentals course at CQAI?",
+      "reference": "Machine Learning Fundamentals course is 8 weeks (120 hours) in duration at intermediate level with prerequisites of Python Programming and Basic Mathematics.",
+      "reference_contexts": [
+        "Course: Machine Learning Fundamentals. Duration: 8 weeks (120 hours). Level: Intermediate. Prerequisites: Python Programming, Basic Mathematics. Course Description: Comprehensive introduction to machine learning covering supervised and unsupervised learning algorithms, model evaluation, and practical implementation using scikit-learn. Students build strong foundation in classical ML before advancing to deep learning.",
+        "Duration: 8 weeks (120 hours). Level: Intermediate. Prerequisites: Python Programming, Basic Mathematics. Course Description: Comprehensive introduction to machine learning covering supervised and unsupervised learning algorithms, model evaluation, and practical implementation using scikit-learn. Students build strong foundation in classical ML before advancing to deep learning. Learning Objectives: - Understand core ML concepts and terminology",
+        "Prerequisites: Python Programming, Basic Mathematics. Course Description: Comprehensive introduction to machine learning covering supervised and unsupervised learning algorithms, model evaluation, and practical implementation using scikit-learn. Students build strong foundation in classical ML before advancing to deep learning. Learning Objectives: - Understand core ML concepts and terminology - Implement supervised learning algorithms"
+      ]
+    },
+    {
+      "user_input": "What are the learning objectives for the Python Programming for AI/ML course?",
+      "reference": "Learning objectives include: write clean, efficient Python code; use Python data structures; handle files and data I/O; utilize NumPy; work with Pandas; create visualizations using Matplotlib and Seaborn; use Jupyter notebooks; understand OOP concepts; work with Python virtual environments; and use Git for version control.",
+      "reference_contexts": [
+        "Learning Objectives: - Write clean, efficient Python code following industry standards - Use Python data structures (lists, dictionaries, tuples, sets) - Handle files and data I/O operations - Utilize NumPy for numerical computing - Work with Pandas for data manipulation - Create visualizations using Matplotlib and Seaborn - Use Jupyter notebooks for interactive development - Understand object-oriented programming concepts",
+        "- Handle files and data I/O operations - Utilize NumPy for numerical computing - Work with Pandas for data manipulation - Create visualizations using Matplotlib and Seaborn - Use Jupyter notebooks for interactive development - Understand object-oriented programming concepts - Work with Python virtual environments - Use Git for version control. Weekly Breakdown: Week 1: Python Fundamentals - Variables, data types, and operators",
+        "- Create visualizations using Matplotlib and Seaborn - Use Jupyter notebooks for interactive development - Understand object-oriented programming concepts - Work with Python virtual environments - Use Git for version control. Weekly Breakdown: Week 1: Python Fundamentals - Variables, data types, and operators - Control flow (if/else, loops) - Functions and scope - String manipulation - Lists and list comprehensions"
+      ]
+    }
+    
+  ]
+
+  
